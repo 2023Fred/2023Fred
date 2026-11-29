@@ -193,6 +193,25 @@ Sou **Administrador de Banco de Dados Oracle SQL (DBA)** com foco em garantir **
 
 ---
 
+## 🚀 Skills muito usadas pela comunidade
+
+Pacotes prontos no padrão aberto `SKILL.md` que turbinam o dia a dia como dev:
+
+| Skill | Categoria | Descrição |
+| :--- | :--- | :--- |
+| `frontend-design` | **UI & Design moderno** | Cria telas responsivas e polidas sem cara de template genérico. |
+| `code-review` | **Revisão de código** | Detecta bugs, edge cases e estilo antes de abrir o Pull Request. |
+| `test-driven-dev` | **Testes & TDD** | Escreve testes primeiro e valida cada correção no terminal. |
+| `systematic-debugging` | **Caçador de bugs** | Investiga a causa raiz passo a passo em vez de chutar remendos. |
+| `mcp-builder` | **Criador de MCP** | Gera servidores MCP do zero para plugar suas APIs ao agente. |
+| `skill-creator` | **Meta-Skill (Skill de Skills!)** | Transforma qualquer rotina repetitiva em uma nova `SKILL.md`. |
+### 🔗 Onde explorar milhares de skills prontas
+- 🌐 **Catálogo oficial:** [agentskills.io](https://agentskills.io)
+- 📦 **Repositório da comunidade:** [VoltAgent/awesome-agent-skills](https://github.com/VoltAgent/awesome-agent-skills)
+- ### 🔗 Onde explorar milhares de skills prontas
+- 🌐 **Catálogo oficial:** [agentskills.io](https://agentskills.io)
+- 📦 **Repositório da comunidade:** [VoltAgent/awesome-agent-skills](https://github.com/VoltAgent/awesome-agent-skills)
+
 ## 📫 Vamos conversar?
 
 Estou aberto a oportunidades como **Oracle DBA SQL**, **Database Oracle**, **Administração, SQL, Backup e Recover, Tuning e Segurança de Bancos Oracle** e projetos de **migração/modernização** de bancos Oracle.
