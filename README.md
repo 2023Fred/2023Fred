@@ -208,9 +208,6 @@ Pacotes prontos no padrão aberto `SKILL.md` que turbinam o dia a dia como dev:
 ### 🔗 Onde explorar milhares de skills prontas
 - 🌐 **Catálogo oficial:** [agentskills.io](https://agentskills.io)
 - 📦 **Repositório da comunidade:** [VoltAgent/awesome-agent-skills](https://github.com/VoltAgent/awesome-agent-skills)
-- ### 🔗 Onde explorar milhares de skills prontas
-- 🌐 **Catálogo oficial:** [agentskills.io](https://agentskills.io)
-- 📦 **Repositório da comunidade:** [VoltAgent/awesome-agent-skills](https://github.com/VoltAgent/awesome-agent-skills)
 
 ## 📫 Vamos conversar?
 
